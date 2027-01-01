@@ -4,7 +4,7 @@ This file is the roadmap AIND-PLN-1204 section 15.1 bootstrap, placed at the rep
 ## What this is
 A personal web app for Wil: pick a phone or laptop clip, tap the subject, a RunPod Serverless GPU tracks it with SAM 2.1, fix any frame, export a green-screen MP4 and a matte MP4 for PowerDirector. The tool only cuts. Output pixels are always the original pixels. Mobile and social quality, not cinema.
 ## Stack
-TypeScript + React (Vite). Hosting: Cloudflare Pages + Pages Functions behind Cloudflare Access. Storage: Cloudflare R2. GPU: one RunPod Serverless endpoint running SAM 2.1 (Apache-2.0) + ffmpeg. Code packets drafted with Claude Duet, QC'd by Grok², built by Grok Build on grok-4.7 only.
+TypeScript + React (Vite). Hosting: Cloudflare Pages + Pages Functions behind Cloudflare Access. Storage: Cloudflare R2. GPU: one RunPod Serverless endpoint running SAM 2.1 (Apache-2.0) + ffmpeg. Code packets QC'd by Grok², built by Grok Build on grok-4.7 only.
 ## Known risks
 - Never send video through a Worker (100 MB body cap). Direct to R2.
 - RunPod payloads 10 MB / 20 MB and results expire: the handler writes to R2 and returns small JSON.

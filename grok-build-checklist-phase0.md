@@ -6,7 +6,7 @@ Packets in this set do not deploy a site, so roadmap §12 item 10 and the previe
 
 ## A. Standing rules (every commit, every report)
 
-1. Model is grok-4.7 only. No Opus. No extra verifier agents.
+1. Model is grok-4.7 only. No other models. No extra verifier agents.
 2. Cut-only: output pixels are the source pixels, never generated, repainted, inpainted or upscaled. Matte operations may change only the matte.
 3. Commercial licenses only. A new dependency needs Grok² review of its license and purpose before it is added.
 4. Test only the files this spike changed.
